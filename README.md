@@ -1,87 +1,56 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="whothatboy — Full Stack Developer" />
+  <img src="assets/banner.svg" width="100%" alt="whothatboy, Full Stack Developer" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=whothatboy&label=PROFILE%20VIEWS&color=E85D04&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/whothatboy"><img src="assets/b-github.svg" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/jvlopes77/"><img src="assets/b-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:jlopesgali@gmail.com"><img src="assets/b-email.svg" alt="E-mail" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=F97316&center=true&vCenter=true&width=760&height=28&lines=%3E+Full+Stack+Developer+in+progress;%3E+Code.+Create.+Evolve.;%3E+Learning+by+building+real+projects" alt="Animated introduction" />
-</p>
-
----
-
-## `01` — Sobre mim
+<h2><img src="assets/h-sobre.svg" width="100%" alt="Sobre mim" /></h2>
 
 Sou desenvolvedor em formação, com foco em **desenvolvimento Full Stack**. Meu objetivo é compreender e construir aplicações de ponta a ponta: interfaces, regras de negócio, APIs, banco de dados e publicação.
 
-Acredito em aprender construindo. Transformo os assuntos que estudo em exercícios e projetos próprios, evoluindo gradualmente minha capacidade de criar soluções úteis e bem estruturadas.
+Acredito em aprender construindo. Transformo o que estudo em exercícios e projetos próprios, evoluindo aos poucos minha capacidade de criar soluções úteis e bem estruturadas.
 
-Atualmente, concentro meus estudos em **JavaScript, SQL, React, Node.js, Express e Supabase**.
+`Ideia` → `Planejamento` → `Código` → `Testes` → `Deploy` → `Evolução`
 
-```bash
-whothatboy@github:~$ whoami
-Desenvolvedor Full Stack em evolução constante.
-Aprendendo, construindo e melhorando um projeto por vez.
-```
-
-## `02` — Foco de estudos
-
-| Área | Tecnologias e fundamentos |
-|---|---|
-| Front-end | HTML5, CSS3, JavaScript e React |
-| Back-end | Node.js, Express e APIs |
-| Banco de dados | SQL, MySQL e Supabase |
-| Ferramentas | Git, GitHub, VS Code e Vercel |
-
-<sub>As tecnologias representam minha prática e trilha de estudos; não uma declaração de domínio profissional de todas elas.</sub>
-
-## `03` — Projetos em destaque
-
-### Coach Up
-Projeto de SaaS voltado para academias e profissionais de educação física. A proposta é facilitar a gestão de alunos e treinos em uma plataforma adaptável à identidade visual de cada negócio. O trabalho envolve exploração de produto, autenticação, banco de dados e infraestrutura.
-
-### Snake Game
-Jogo desenvolvido para praticar JavaScript, lógica de programação e Canvas, trabalhando movimentação, colisões, pontuação e reinício da partida.
-
-### WonderHair
-Site institucional para barbearia, criado para praticar HTML e CSS com foco em identidade visual, organização de conteúdo e layouts responsivos.
-
-## `04` — Minha jornada
-
-`IDEIA` → `PLANEJAMENTO` → `CÓDIGO` → `TESTES` → `DEPLOY` → `EVOLUÇÃO`
-
-Meu processo é aprender um conceito, aplicar na prática, testar, corrigir e melhorar continuamente.
-
-## `05` — Tecnologias
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mysql,supabase,git,github,vscode,vercel&theme=dark" alt="Tecnologias e ferramentas em estudo" />
-</p>
-
-## `06` — Estatísticas do GitHub
+<h2><img src="assets/h-tech.svg" width="100%" alt="Tecnologias" /></h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=whothatboy&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=F97316&text_color=DDD4CA&icon_color=F97316" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whothatboy&layout=compact&hide_border=true&bg_color=0D0D12&title_color=F97316&text_color=DDD4CA" alt="Most used languages" />
+  <img src="assets/s-pratico.svg" width="270" alt="Já pratico: HTML5, CSS3, JavaScript, Git, GitHub e VS Code" />
+  <img src="assets/s-estudando.svg" width="270" alt="Estudando: React, Node.js, Express, SQL, MySQL, Supabase, Cloudflare R2 e Vercel" />
+  <img src="assets/s-aprender.svg" width="270" alt="Quero aprender: Next.js, React Native e Inteligência Artificial" />
 </p>
+
+<sub>Círculo cheio: uso nos meus projetos. Círculo vazio: em estudo e exploração. Tracejado: ainda vou começar. Não é uma declaração de domínio profissional.</sub>
+
+<h2><img src="assets/h-projetos.svg" width="100%" alt="Projetos em destaque" /></h2>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=whothatboy&hide_border=true&background=0D0D12&ring=F97316&fire=E85D04&currStreakLabel=F97316&sideLabels=DDD4CA&dates=90877E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+  <img src="assets/p-coachup.svg" width="270" alt="Coach Up: SaaS para academias e profissionais de educação física. Em desenvolvimento." />
+  <img src="assets/p-snake.svg" width="270" alt="Snake Game: jogo em JavaScript e Canvas. Projeto de prática." />
+  <img src="assets/p-wonderhair.svg" width="270" alt="WonderHair: site institucional de barbearia em HTML e CSS. Projeto de prática." />
 </p>
 
-## `07` — Próximos passos
+<p align="center"><sub>Todos os repositórios estão em <a href="https://github.com/whothatboy?tab=repositories">github.com/whothatboy</a>.</sub></p>
+
+<h2><img src="assets/h-stats.svg" width="100%" alt="Estatísticas do GitHub" /></h2>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=whothatboy&show_icons=true&bg_color=0A0A0B&border_color=2A2A30&title_color=E8641B&text_color=EDE6DC&icon_color=E8641B" alt="Estatísticas do GitHub de whothatboy" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whothatboy&layout=compact&bg_color=0A0A0B&border_color=2A2A30&title_color=E8641B&text_color=EDE6DC" alt="Linguagens mais usadas por whothatboy" />
+</p>
+
+<h2><img src="assets/h-proximos.svg" width="100%" alt="Próximos passos" /></h2>
 
 - Consolidar JavaScript e lógica de programação.
 - Avançar na construção de aplicações com React.
 - Aprofundar SQL, modelagem de dados e Supabase.
 - Desenvolver APIs com Node.js e Express.
-- Explorar Next.js e React Native gradualmente.
-
----
+- Explorar Next.js e React Native aos poucos.
 
 <p align="center">
-  <strong>CODE. CREATE. EVOLVE.</strong><br/>
   <sub>Aprender todos os dias. Construir com propósito. Evoluir sem parar.</sub>
 </p>
