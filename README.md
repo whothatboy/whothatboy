@@ -31,7 +31,6 @@ Acredito em aprender construindo. Transformo o que estudo em exercícios e proje
 <p align="center">
   <img src="assets/p-coachup.svg" width="270" alt="Coach Up: SaaS para academias e profissionais de educação física. Em desenvolvimento." />
   <img src="assets/p-snake.svg" width="270" alt="Snake Game: jogo em JavaScript e Canvas. Projeto de prática." />
-  <img src="assets/p-wonderhair.svg" width="270" alt="WonderHair: site institucional de barbearia em HTML e CSS. Projeto de prática." />
 </p>
 
 <p align="center"><sub>Todos os repositórios estão em <a href="https://github.com/whothatboy?tab=repositories">github.com/whothatboy</a>.</sub></p>
