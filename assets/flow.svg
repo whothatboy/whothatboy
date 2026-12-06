@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+<style>
+text{font-family:JetBrains Mono,Consolas,monospace}
+.node{animation:active 9s ease-in-out infinite}
+.ring{opacity:0;animation:ring 9s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes active{0%,12%{fill:#F29A38}16%,100%{fill:#171216}}
+@keyframes ring{0%{opacity:.8;transform:scale(.55)}18%,100%{opacity:0;transform:scale(1.65)}}
+.dash{animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-16}}
+.pulse{animation:move 9s linear infinite}
+@keyframes move{0%{transform:translateX(0)}83%{transform:translateX(800px)}100%{transform:translateX(800px);opacity:0}}
+</style>
+<defs><linearGradient id="trail"><stop offset="0" stop-color="#F29A38" stop-opacity="0"/><stop offset="1" stop-color="#F29A38"/></linearGradient></defs>
+<path d="M80 54H920" stroke="#493326" stroke-width="2"/>
+<g><circle class="ring" cx="80" cy="54" r="17" fill="none" stroke="#F29A38" stroke-width="2" style="animation-delay:0s"/><circle class="node" cx="80" cy="54" r="8" fill="#171216" stroke="#F29A38" stroke-width="2.2" style="animation-delay:0s"/><text x="80" y="27" text-anchor="middle" font-size="11" fill="#A99A8D">01</text><text x="80" y="91" text-anchor="middle" font-size="14" fill="#F4F0EA">LEARN</text></g>
+<g><circle class="ring" cx="248" cy="54" r="17" fill="none" stroke="#F29A38" stroke-width="2" style="animation-delay:1.5s"/><circle class="node" cx="248" cy="54" r="8" fill="#171216" stroke="#F29A38" stroke-width="2.2" style="animation-delay:1.5s"/><text x="248" y="27" text-anchor="middle" font-size="11" fill="#A99A8D">02</text><text x="248" y="91" text-anchor="middle" font-size="14" fill="#F4F0EA">PLAN</text></g>
+<g><circle class="ring" cx="416" cy="54" r="17" fill="none" stroke="#F29A38" stroke-width="2" style="animation-delay:3s"/><circle class="node" cx="416" cy="54" r="8" fill="#171216" stroke="#F29A38" stroke-width="2.2" style="animation-delay:3s"/><text x="416" y="27" text-anchor="middle" font-size="11" fill="#A99A8D">03</text><text x="416" y="91" text-anchor="middle" font-size="14" fill="#F4F0EA">BUILD</text></g>
+<g><circle class="ring" cx="584" cy="54" r="17" fill="none" stroke="#F29A38" stroke-width="2" style="animation-delay:4.5s"/><circle class="node" cx="584" cy="54" r="8" fill="#171216" stroke="#F29A38" stroke-width="2.2" style="animation-delay:4.5s"/><text x="584" y="27" text-anchor="middle" font-size="11" fill="#A99A8D">04</text><text x="584" y="91" text-anchor="middle" font-size="14" fill="#F4F0EA">TEST</text></g>
+<g><circle class="ring" cx="752" cy="54" r="17" fill="none" stroke="#F29A38" stroke-width="2" style="animation-delay:6s"/><circle class="node" cx="752" cy="54" r="8" fill="#171216" stroke="#F29A38" stroke-width="2.2" style="animation-delay:6s"/><text x="752" y="27" text-anchor="middle" font-size="11" fill="#A99A8D">05</text><text x="752" y="91" text-anchor="middle" font-size="14" fill="#F4F0EA">SHIP</text></g>
+<g><circle class="ring" cx="920" cy="54" r="17" fill="none" stroke="#F29A38" stroke-width="2" style="animation-delay:7.5s"/><circle class="node" cx="920" cy="54" r="8" fill="#171216" stroke="#F29A38" stroke-width="2.2" style="animation-delay:7.5s"/><text x="920" y="27" text-anchor="middle" font-size="11" fill="#A99A8D">06</text><text x="920" y="91" text-anchor="middle" font-size="14" fill="#F4F0EA">REPEAT</text></g>
+<g class="pulse"><rect x="10" y="53" width="70" height="2" fill="url(#trail)"/><circle cx="80" cy="54" r="4" fill="#FFF3E2"/></g>
+<path class="dash" d="M920 108 C920 144 80 144 80 108" fill="none" stroke="#E36D2E" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="500" y="132" text-anchor="middle" font-size="11" letter-spacing="2" fill="#A99A8D">git push origin main &amp;&amp; repeat</text>
+</svg>
