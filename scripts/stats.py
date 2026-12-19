@@ -10,10 +10,8 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
 FONTS = Path(__file__).parent / "fonts"
-ANTON = TTFont(FONTS / "Anton-Regular.ttf")
 INTER = TTFont(FONTS / "Inter-Medium.otf")
-INTERB = TTFont(FONTS / "Inter-SemiBold.otf")
-OR, TXT, MUT, PANEL, INK = "#E8641B", "#EDE6DC", "#A39D94", "#101013", "#0A0A0B"
+OR, TXT, MUT, PANEL = "#E8641B", "#F3EDE4", "#A79E93", "#0C0B0B"
 fmt = lambda v: ("%.1f" % v).rstrip("0").rstrip(".")
 
 def width(f, text, size, ls=0):
@@ -75,28 +73,29 @@ def compute(u):
                 langs=[(n, s / tot * 100) for n, s in top])
 
 def render(s):
-    W, H, M = 830, 250, 8
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W+M} {H+M}" role="img" aria-label="Atividade no GitHub: {s["total"]} contribuições públicas nos últimos 12 meses, {s["repos"]} repositórios públicos, sequência atual de {s["cur"]} dias, maior sequência de {s["longest"]} dias."><title>Atividade no GitHub</title>',
-           f'<rect x="{M}" y="{M}" width="{W}" height="{H}" fill="{OR}"/><rect x="1" y="1" width="{W-2}" height="{H-2}" fill="{PANEL}" stroke="{TXT}" stroke-width="2"/>',
-           f'<path d="{tpath(ANTON, "ÚLTIMOS 12 MESES", 22, 24, 40, 2)}" fill="{OR}"/>']
-    cells = [(s["total"], "contribuições públicas"), (s["repos"], "repositórios públicos"),
-             (s["cur"], "dias de sequência atual"), (s["longest"], "maior sequência, em dias")]
+    W, H, M = 846, 236, 36
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Atividade no GitHub: {s["total"]} contribuições públicas nos últimos 12 meses, {s["repos"]} repositórios públicos, sequência atual de {s["cur"]} dias, maior sequência de {s["longest"]} dias."><title>Atividade no GitHub</title>',
+           f'<rect width="{W}" height="{H}" fill="{PANEL}"/>']
+    cells = [(s["total"], "contribuições em 12 meses"), (s["repos"], "repositórios públicos"),
+             (s["cur"], "dias seguidos agora"), (s["longest"], "dias na maior sequência")]
     for i, (num, lab) in enumerate(cells):
-        cx, cy = 24 + (i % 2) * 190, 54 + (i // 2) * 82
-        out.append(f'<path d="{tpath(ANTON, str(num), 48, cx, cy+48)}" fill="{TXT}"/>')
-        out.append(f'<path d="{tpath(INTER, lab, 12.5, cx, cy+70)}" fill="{MUT}"/>')
-    out.append(f'<rect x="418" y="24" width="2" height="{H-48}" fill="#2A2A30"/>')
-    out.append(f'<path d="{tpath(ANTON, "LINGUAGENS", 22, 444, 40, 2)}" fill="{OR}"/>')
-    if not s["langs"]:
-        out.append(f'<path d="{tpath(INTER, "Ainda sem código público para contar.", 14, 444, 90)}" fill="{MUT}"/>')
-    shades = [OR, "#F27B35", "#C95417", "#A64513", "#7E350F"]
+        x = M + i * 200
+        out.append(f'<path d="{tpath(INTER, str(num), 46, x, 78, -1.5)}" fill="{TXT}"/>')
+        out.append(f'<path d="{tpath(INTER, lab, 13, x, 104)}" fill="{MUT}"/>')
+    # Barra unica com a proporcao de cada linguagem e a legenda logo abaixo.
+    shades = [OR, "#F4A56F", "#A64513", "#EDE6DC", "#6E6E76"]
+    total = sum(p for _, p in s["langs"]) or 1
+    x, lx = M, M
     for i, (n, pct) in enumerate(s["langs"]):
-        y = 66 + i * 32; bw = max(4, 220 * pct / 100)
-        out.append(f'<path d="{tpath(INTERB, n, 13, 444, y+12)}" fill="{TXT}"/>')
-        out.append(f'<rect x="548" y="{y}" width="220" height="14" fill="#1A1A1E"/><rect x="548" y="{y}" width="{fmt(bw)}" height="14" fill="{shades[i]}"/>')
-        out.append(f'<path d="{tpath(INTER, "%.0f%%" % pct, 12, 548 + 228, y+12)}" fill="{MUT}"/>')
-    date = datetime.date.today().strftime("%d/%m/%Y")
-    out.append(f'<path d="{tpath(INTER, "Atualizado em " + date + ". Contagem só de atividade pública.", 11.5, 24, H-12)}" fill="#6E6E76"/>')
+        bw = (W - 2 * M) * pct / total
+        out.append(f'<rect x="{fmt(x)}" y="146" width="{fmt(max(bw - 2, 1))}" height="8" fill="{shades[i]}"/>')
+        x += bw
+        label = "%s %s" % (n, "<1%" if pct < 1 else "%.0f%%" % pct)
+        out.append(f'<rect x="{fmt(lx)}" y="178" width="10" height="10" fill="{shades[i]}"/>')
+        out.append(f'<path d="{tpath(INTER, label, 13, lx + 18, 188)}" fill="{TXT}"/>')
+        lx += width(INTER, label, 13) + 44
+    if not s["langs"]:
+        out.append(f'<path d="{tpath(INTER, "Ainda sem código público para contar.", 13, M, 160)}" fill="{MUT}"/>')
     out.append("</svg>")
     return "".join(out)
 

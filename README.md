@@ -1,63 +1,59 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="whothatboy, Full Stack Developer" />
-</p>
+<img src="assets/banner.jpg" width="100%" alt="whothatboy. Desenvolvimento full stack, da interface ao banco de dados." />
 
-<p align="center">
-  <a href="https://github.com/whothatboy"><img src="assets/b-github.svg" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/jvlopes77/"><img src="assets/b-linkedin.svg" alt="LinkedIn" /></a>
-  <a href="mailto:jlopesgali@gmail.com"><img src="assets/b-email.svg" alt="E-mail" /></a>
-</p>
+Estou migrando para a área de tecnologia e aprendo construindo: cada assunto que estudo vira um projeto, e os que já funcionam estão no ar para você testar.
 
-<h2><img src="assets/h-sobre.svg" width="100%" alt="Sobre mim" /></h2>
+[LinkedIn](https://www.linkedin.com/in/jvlopes77/) &nbsp;·&nbsp; [E-mail](mailto:jlopesgali@gmail.com)
 
-Estou migrando para a área de tecnologia e meu objetivo é trabalhar com desenvolvimento **Full Stack**: da interface ao banco de dados, passando pela API e pelo deploy.
+## Projetos
 
-Aprendo fazendo. Cada assunto que estudo vira um exercício ou um projeto meu, e é aqui que eu mostro o que já saiu do papel e o que ainda estou aprendendo.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://casa-pata.vercel.app"><img src="assets/projeto-agenda.jpg" width="100%" alt="Tela de agendamento de um pet shop de demonstração, com escolha de serviço, data e horário" /></a>
+      <h3>Agenda White-Label</h3>
+      <p>Agendamento online em que várias empresas usam o mesmo sistema. O próprio PostgreSQL impede duas reservas no mesmo horário.</p>
+      <p><sub>JavaScript, PostgreSQL, Supabase</sub></p>
+      <p><a href="https://casa-pata.vercel.app">Testar</a> &nbsp;·&nbsp; <a href="https://github.com/whothatboy/Agendamento-WhiteLabel">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fintrack-vert-eight.vercel.app"><img src="assets/projeto-fintrack.jpg" width="100%" alt="Painel do FinTrack com saldo, receitas, despesas e gráficos, preenchido com dados fictícios" /></a>
+      <h3>FinTrack</h3>
+      <p>Controle financeiro pessoal com comparação entre meses, busca, filtros e gráficos desenhados em SVG, sem bibliotecas.</p>
+      <p><sub>HTML, CSS, JavaScript</sub></p>
+      <p><a href="https://fintrack-vert-eight.vercel.app">Testar</a> &nbsp;·&nbsp; <a href="https://github.com/whothatboy/FinTrack">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://snake-game-wonder-bbad.vercel.app"><img src="assets/projeto-snake.jpg" width="100%" alt="Snake Game em pixel art, com a cobrinha verde e a maçã em um tabuleiro quadriculado" /></a>
+      <h3>Snake Game</h3>
+      <p>O clássico da cobrinha em pixel art, com movimento suave, sons 8-bit e recorde salvo no navegador.</p>
+      <p><sub>JavaScript, Canvas, Web Audio</sub></p>
+      <p><a href="https://snake-game-wonder-bbad.vercel.app">Jogar</a> &nbsp;·&nbsp; <a href="https://github.com/whothatboy/SNAKE-GAME">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://orgcoachup.com.br/"><img src="assets/projeto-coachup.jpg" width="100%" alt="Página inicial da Coach Up, app de treino para academias e personal trainers" /></a>
+      <h3>Coach Up</h3>
+      <p>App de treino para academias, com a marca de cada uma, e para personal trainers. Tem vídeos, registro de carga e evolução do aluno.</p>
+      <p><sub>Next.js, Supabase, Cloudflare R2</sub></p>
+      <p><a href="https://orgcoachup.com.br/">Conhecer</a></p>
+    </td>
+  </tr>
+</table>
 
-Hoje meus estudos se concentram em JavaScript, SQL, React, Node.js, Express e Supabase.
+## Tecnologias
 
-> [!NOTE]
-> Tudo o que está aqui é prática. Alguns projetos estão incompletos e algumas tecnologias ainda estou aprendendo. Deixei isso marcado em cada seção.
+**Uso nos projetos:** HTML, CSS, JavaScript, Git, GitHub, VS Code
 
-<p align="center">
-  <img src="assets/retrato.svg" width="220" alt="Ilustração do Ichigo Kurosaki" />
-</p>
+**Estudando:** React, Next.js, TypeScript, Node.js, Express, SQL, MySQL, Supabase, Cloudflare R2, Vercel
 
-<h2><img src="assets/h-tech.svg" width="100%" alt="Tecnologias" /></h2>
+**Quero aprender:** React Native, Inteligência Artificial
 
-<p align="center">
-  <img src="assets/s-pratico.svg" width="270" alt="Já pratico: HTML5, CSS3, JavaScript, Git, GitHub e VS Code" />
-  <img src="assets/s-estudando.svg" width="270" alt="Estudando: React, Node.js, Express, SQL, MySQL, Supabase, Cloudflare R2 e Vercel" />
-  <img src="assets/s-aprender.svg" width="270" alt="Quero aprender: Next.js, React Native e Inteligência Artificial" />
-</p>
+## Atividade
 
-<sub>Quadrado cheio: uso nos meus projetos. Quadrado vazio: em estudo e exploração. Tracejado: ainda vou começar. Não é uma declaração de domínio profissional.</sub>
+<img src="https://raw.githubusercontent.com/whothatboy/whothatboy/output/stats.svg" width="100%" alt="Contribuições, repositórios, sequências e linguagens mais usadas no meu GitHub, atualizado automaticamente" />
 
-<h2><img src="assets/h-projetos.svg" width="100%" alt="Projetos" /></h2>
-
-<p align="center">
-  <img src="assets/p-coachup.svg" width="270" alt="Coach Up: SaaS para academias e profissionais de educação física. Em desenvolvimento." />
-  <img src="assets/p-snake.svg" width="270" alt="Snake Game: jogo em JavaScript e Canvas. Projeto de prática." />
-</p>
-
-<p align="center"><sub>Todos os repositórios estão em <a href="https://github.com/whothatboy?tab=repositories">github.com/whothatboy</a>.</sub></p>
-
-<h2><img src="assets/h-stats.svg" width="100%" alt="Atividade" /></h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/whothatboy/whothatboy/output/stats.svg" width="100%" alt="Números reais do meu GitHub: contribuições, repositórios, sequências e linguagens mais usadas." />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/whothatboy/whothatboy/output/github-contribution-grid-snake-orange.svg" width="100%" alt="Gráfico das minhas contribuições, com uma cobrinha comendo os quadrados." />
-</p>
-
-<h2><img src="assets/h-proximos.svg" width="100%" alt="Próximos passos" /></h2>
-
-- Consolidar JavaScript e lógica de programação.
-- Avançar na construção de aplicações com React.
-- Aprofundar SQL, modelagem de dados e Supabase.
-- Desenvolver APIs com Node.js e Express.
-- Explorar Next.js e React Native aos poucos.
-
-<p align="center"><sub>Obrigado por passar por aqui.</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whothatboy/whothatboy/output/github-contribution-grid-snake-orange.svg" />
+  <img src="https://raw.githubusercontent.com/whothatboy/whothatboy/output/github-contribution-grid-snake.svg" width="100%" alt="Gráfico das minhas contribuições, com uma cobrinha comendo os quadrados" />
+</picture>
