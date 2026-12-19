@@ -28,7 +28,7 @@ def tpath(f, text, size, x, y, ls=0):
     return " ".join(out)
 
 QUERY = """query($login:String!){user(login:$login){
- repositories(ownerAffiliation:OWNER,isFork:false,privacy:PUBLIC,first:100){totalCount nodes{languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}}
+ repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100){totalCount nodes{languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}}
  contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
 
 def fetch(login):
