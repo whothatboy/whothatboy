@@ -13,6 +13,22 @@ Estou migrando para a área de tecnologia e aprendo construindo: cada assunto qu
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://dbo-fitness.pages.dev"><img src="assets/projeto-dbo.jpg" width="100%" alt="Página inicial da DBO Fitness, com o personal Daniel Oliveira segurando um troféu" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/projeto-dbo-painel.gif" width="100%" alt="Painel do personal em uso, com alunos de teste: início, lista de alunos, ficha de um aluno e modelos de treino" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>DBO Fitness</h3>
+      <p>Plataforma de consultoria de treino online, feita para um cliente. Reúne o site, o painel em que o personal monta os treinos e o aplicativo em que o aluno treina e acompanha a evolução. O próprio banco garante que cada aluno veja só os seus dados.</p>
+      <p><sub>React, TypeScript, PostgreSQL, Supabase, PWA</sub></p>
+      <p><a href="https://dbo-fitness.pages.dev">Conhecer</a> &nbsp;·&nbsp; Em fase de teste</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://casa-pata.vercel.app"><img src="assets/projeto-agenda.jpg" width="100%" alt="Tela de agendamento de um pet shop de demonstração, com escolha de serviço, data e horário" /></a>
       <h3>Agenda White-Label</h3>
       <p>Agendamento online em que várias empresas usam o mesmo sistema. O próprio PostgreSQL impede duas reservas no mesmo horário.</p>
