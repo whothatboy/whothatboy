@@ -1,10 +1,14 @@
-<img src="assets/banner.jpg" width="100%" alt="whothatboy. Desenvolvimento full stack, da interface ao banco de dados." />
+<img src="assets/capa.svg" width="100%" alt="whothatboy. Desenvolvimento full stack, da interface ao banco de dados." />
 
 Estou migrando para a área de tecnologia e aprendo construindo: cada assunto que estudo vira um projeto, e os que já funcionam estão no ar para você testar.
 
 [LinkedIn](https://www.linkedin.com/in/jvlopes77/) &nbsp;·&nbsp; [E-mail](mailto:jlopesgali@gmail.com)
 
-## Projetos
+## 01 · Sobre mim
+
+<img src="assets/terminal.svg" width="100%" alt="Terminal: whothatboy, São Paulo. Full stack, da interface ao banco de dados. No momento, construindo o StockFlow, um controle de estoque com Next.js e Supabase." />
+
+## 02 · Projetos
 
 <table>
   <tr>
@@ -41,15 +45,13 @@ Estou migrando para a área de tecnologia e aprendo construindo: cada assunto qu
   </tr>
 </table>
 
-## Tecnologias
+## 03 · Tecnologias
 
-**Uso nos projetos:** HTML, CSS, JavaScript, Git, GitHub, VS Code
+<img src="assets/tecnologias.svg" width="100%" alt="Uso nos projetos: HTML, CSS, JavaScript, Git, GitHub e VS Code. Estudando: React, Next.js, TypeScript, Node.js, Express, PostgreSQL, MySQL, Supabase, Cloudflare R2 e Vercel." />
 
-**Estudando:** React, Next.js, TypeScript, Node.js, Express, SQL, MySQL, Supabase, Cloudflare R2, Vercel
+**Quero aprender:** React Native e Inteligência Artificial
 
-**Quero aprender:** React Native, Inteligência Artificial
-
-## Atividade
+## 04 · Atividade
 
 <img src="https://raw.githubusercontent.com/whothatboy/whothatboy/output/stats.svg" width="100%" alt="Contribuições, repositórios, sequências e linguagens mais usadas no meu GitHub, atualizado automaticamente" />
 
