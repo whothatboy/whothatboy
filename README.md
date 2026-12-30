@@ -1,4 +1,4 @@
-<img src="assets/capa.svg" width="100%" alt="whothatboy. Desenvolvimento full stack, da interface ao banco de dados." />
+<img src="assets/capa.svg" width="100%" alt="João Victor. Desenvolvimento full stack, da interface ao banco de dados." />
 
 Estou migrando para a área de tecnologia e aprendo construindo: cada assunto que estudo vira um projeto, e os que já funcionam estão no ar para você testar.
 
@@ -6,7 +6,7 @@ Estou migrando para a área de tecnologia e aprendo construindo: cada assunto qu
 
 ## 01 · Sobre mim
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal: whothatboy, São Paulo. Full stack, da interface ao banco de dados. No momento, construindo o StockFlow, um controle de estoque com Next.js e Supabase." />
+<img src="assets/terminal.svg" width="100%" alt="Terminal: João Victor, São Paulo. Full stack, da interface ao banco de dados. No momento, construindo o StockFlow, um controle de estoque com Next.js e Supabase." />
 
 ## 02 · Projetos
 
